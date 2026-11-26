@@ -5,9 +5,12 @@ import PackageDescription
 
 let package = Package(
     name: "trusted_time",
+    platforms: [
+        .iOS("13.0"),
+    ],
     products: [
         .library(
-            name: "trusted_time",
+            name: "trusted-time",
             targets: ["trusted_time"]),
     ],
     dependencies: [],
